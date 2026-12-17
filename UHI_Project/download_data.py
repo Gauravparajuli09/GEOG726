@@ -28,15 +28,15 @@ DATA = Path("Datasets")
 NLCD_ID = "projects/sat-io/open-datasets/USGS/ANNUAL_NLCD/LANDCOVER"
 CLASS_CODES = [[41, 42, 43, 52, 90], [71, 81, 82, 95], [31], [11], [21, 22, 23, 24]]   # 0-4, same order as the notebook
 
-# Boundaries (copied from the original shapefiles once)
+# Boundaries (made once from the original shapefiles in Datasets/Boundary)
 for sub in ["Boundary", "Landsat", "NLCD"]:
     (DATA / sub).mkdir(parents=True, exist_ok=True)
 county_file, city_file = DATA / "Boundary" / "pulaski_county.gpkg", DATA / "Boundary" / "little_rock.gpkg"
 if not county_file.exists():
-    gpd.read_file("Boundary/Pulaski_Boundary.shp").to_crs(CRS).to_file(county_file)
+    gpd.read_file("Datasets/Boundary/Pulaski_Boundary.shp").to_crs(CRS).to_file(county_file)
 if not city_file.exists():
     county_tmp = gpd.read_file(county_file)
-    gpd.read_file("Boundary/Little_Rock_Boundary.shp").to_crs(CRS).dissolve().clip(county_tmp).to_file(city_file)
+    gpd.read_file("Datasets/Boundary/Little_Rock_Boundary.shp").to_crs(CRS).dissolve().clip(county_tmp).to_file(city_file)
 county = gpd.read_file(county_file)
 
 # 30 m grid around the county (1 km margin), snapped to 30 m
