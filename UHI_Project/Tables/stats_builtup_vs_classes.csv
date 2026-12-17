@@ -1,0 +1,5 @@
+,mean_diff,ci_low,ci_high,summers_higher,p_wilcoxon,p_ttest,p_holm
+Built-up − Dense vegetation,12.277,11.8542,12.6998,14.0,0.0001,0.0,0.0005
+Built-up − Crop or grass,6.911,6.1237,7.6984,14.0,0.0001,0.0,0.0005
+Built-up − Barren,0.5391,-0.1513,1.2296,9.0,0.1937,0.1155,0.1937
+Built-up − Water,14.5316,13.5297,15.5335,14.0,0.0001,0.0,0.0005

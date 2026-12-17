@@ -1,0 +1,9 @@
+numpy
+pandas
+geopandas
+rasterio
+matplotlib
+scipy
+jupyter
+# only for download_data.py:
+earthengine-api

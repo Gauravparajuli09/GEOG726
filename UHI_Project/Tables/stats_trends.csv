@@ -1,0 +1,5 @@
+,slope_per_decade,ci_low,ci_high,p_mann_kendall
+County,2.1068,-4.7395,7.9366,0.9145
+Little Rock,3.0183,-4.8,8.7723,0.5906
+Rural,1.8619,-5.3458,8.2061,0.8299
+SUHI,0.7288,-0.414,1.8971,0.2331

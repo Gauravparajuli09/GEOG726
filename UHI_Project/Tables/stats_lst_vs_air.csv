@@ -1,0 +1,5 @@
+,pearson_r,p_value
+urban LST vs. air tavg,0.659,0.01
+urban LST vs. air tmax,0.61,0.021
+rural LST vs. air tavg,0.637,0.014
+rural LST vs. air tmax,0.597,0.024
